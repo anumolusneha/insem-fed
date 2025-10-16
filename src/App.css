@@ -1,0 +1,76 @@
+/* Container styling */
+.container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 30px;
+  max-width: 750px;
+  margin: 50px auto;
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Title styling */
+.title {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 900;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* Card styling */
+.card {
+  background: #ffffffdd;
+  border-radius: 14px;
+  padding: 30px 35px;
+  box-shadow: 0 8px 20px rgba(44, 62, 80, 0.12);
+  display: flex;
+  gap: 30px;
+  transition: all 0.3s ease;
+}
+
+/* Horizontal and vertical layouts */
+.horizontalCard {
+  flex-direction: row;
+}
+
+.verticalCard {
+  flex-direction: column;
+}
+
+/* Individual fields with unique colors */
+.field {
+  flex: 1;
+  padding-bottom: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s ease;
+  color: #34495e;
+}
+
+/* Color coding each field for vibrance */
+.field.name {
+  border-bottom-color: #e67e22; 
+}
+
+.field.id {
+  border-bottom-color: #2980b9; 
+}
+
+.field.branch {
+  border-bottom-color: #27ae60; 
+}
+
+.field.college {
+  border-bottom-color: #8e44ad; 
+}
+
+
+.field:hover {
+  color: #2c3e50;
+  border-bottom-width: 4px;
+  cursor: default;
+}
